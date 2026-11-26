@@ -111,3 +111,11 @@ Yes, an explicit anchor value acts as the initial state and takes precedence ove
 The class `Graph` of the package "Graph" has the method `connected-components` for finding strongly connected components.
 Proceed with the implementation.
 ```
+
+----
+
+## AI-agent skill
+
+```text
+I recently updated the "LLM::Graph" package to have cyclic graphs. Examine the file "./docs/LLM-graphs-with-loops.ipynb" and if you see necessary "./lib/LLM/Graph.rakumod" and update the AI-agent skill in "./resources" to know how to make cyclic LLM-graphs.
+```
